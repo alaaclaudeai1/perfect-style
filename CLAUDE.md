@@ -18,7 +18,7 @@ The owner sends reference images that show aspects of the style: facial expressi
 
 1. **Ask which aspect each image shows** if the owner hasn't said.
 2. **Check for an artist notice** (see above).
-3. **Save it** as `references/<aspect>/S##_<short-name>.<ext>`, numbering on from the last S entry in the reference log. The aspect folders are `eyes`, `mouths`, `hands`, `expressions`, `perspective` and `overall-style` (for linework, brush, colour, shading and anything that isn't one feature). Add a folder if a new aspect comes up.
+3. **Save it** as `references/<aspect>/S##_<short-name>.<ext>`, numbering on from the last S entry in the reference log. The aspect folders are `eyes`, `heads`, `mouths`, `hands`, `expressions`, `perspective` and `overall-style` (for linework, brush, colour, shading and anything that isn't one feature). Add a folder if a new aspect comes up.
 4. **Log it** in `ART-STYLE.md` section 8.
 5. **Study it** following "How a reference is studied" in `ART-STYLE.md`. Answer the study questions of every section it touches, measure where you can, and write each finding as a rule with its evidence and status. Confirm, refine or record a conflict with the rules already there; never silently override an owner rule.
 6. **Move answered questions** out of section 10 (open questions), and add new ones.
